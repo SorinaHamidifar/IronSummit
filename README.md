@@ -1,7 +1,7 @@
 # ==========================================
 # Project: PeakForge
 # Description:
-# A peak destination for strong architecture, disciplined code
+# A peak destination for strong architecture, disciplined cod
 # and steady growth as a developer.
 # ==========================================
 
